@@ -1,0 +1,47 @@
+{
+    "quality_masterpiece": "masterpiece, best quality, ultra-detailed, intricate details, highres",
+    "quality_details": "intricate details, ultra-detailed, high detail, sharp focus, 8k",
+    "quality_simple": "simple background, clean, minimalist, flat colors",
+    
+    "style_photo": "photorealistic, photograph, realistic, 8k uhd",
+    "style_anime": "anime style, anime artwork, key visual, high-quality anime",
+    "style_fantasy": "fantasy illustration, magical, enchanting, D&D concept art, epic fantasy",
+    "style_concept": "concept art, concept design, matte painting",
+    "style_oil": "oil painting, masterpiece painting, impasto",
+    "style_watercolor": "watercolor painting, ink wash",
+    "style_gothic": "gothic style, dark fantasy, moody",
+    "style_cyberpunk": "cyberpunk city, neon lights, futuristic, high-tech",
+    "style_3d": "3d render, octane render, unreal engine, CGI",
+
+    "shot_portrait": "portrait, face shot, headshot, close-up shot",
+    "shot_upper_body": "upper body, cowboy shot, medium shot",
+    "shot_full_body": "full body shot, wide shot",
+    "shot_dynamic": "dynamic angle, dutch angle, from above, from below",
+
+    "light_cinematic": "cinematic lighting, dramatic lighting, volumetric lighting, god rays",
+    "light_studio": "studio lighting, soft light, professional portrait lighting, rim light",
+    "light_dark": "dark, moody lighting, low-key lighting, noir",
+    "light_vibrant": "vibrant, colorful lighting, neon lights, iridescent",
+
+    "emotion_happy": "smiling, happy expression, joyful, laughing",
+    "emotion_sad": "sad expression, crying, tears in eyes, melancholic",
+    "emotion_angry": "angry expression, furious, enraged, scowling",
+    "emotion_surprised": "surprised expression, shocked, astonished",
+    "emotion_smug": "smug expression, confident, smirking",
+    "emotion_serious": "serious expression, determined, focused",
+
+    "fix_anatomy": "perfect anatomy, correct proportions, realistic body",
+    "fix_face": "beautiful face, detailed face, perfect face, symmetrical face",
+    "fix_eyes": "detailed eyes, beautiful eyes, expressive eyes",
+    "fix_hair": "beautiful detailed hair, flowing hair",
+    
+    "color_vibrant": "vibrant colors, colorful, high saturation",
+    "color_monochrome": "monochrome, black and white, grayscale",
+    "color_pastel": "pastel colors, soft colors, muted palette",
+
+    "neg_ugly": "ugly, disfigured, deformed, morbid, grotesque",
+    "neg_bad_anatomy": "bad anatomy, poor proportions, malformed limbs, extra limbs, missing limbs, mutated hands",
+    "neg_bad_hands": "bad hands, fused fingers, too many fingers, extra fingers, missing fingers, deformed hands",
+    "neg_blurry": "blurry, out of focus, low quality, jpeg artifacts, grainy",
+    "neg_signature": "signature, watermark, username, text, artist name"
+}
